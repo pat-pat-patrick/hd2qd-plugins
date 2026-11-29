@@ -34,5 +34,9 @@
   "HD2QD.LobbyBrowser.dll": {
     "title": "大厅浏览器",
     "summary": "把 Helldivers 2 的公开大厅列成管理器的一个标签页（Quick Deploy 0.25.0 以上；更早的版本是独立窗口），自己挑要进的大厅，而不是靠游戏随机匹配：星球、战线、难度、人数、任务、区域、SOS、延迟、房主与时长，可排序；按星球、难度、任务、地图、战局效果与区域筛选，并可保存预设。"
+  },
+  "HD2QD.HD2Music.dll": {
+    "title": "HD2 音乐",
+    "summary": "移植自 127_MU@BiliBili 的 HD2 Music Mod，本项目仅作移植与优化。管理器里的网易云音乐：扫码/Cookie/短信登录、歌单、电台、播客与歌词同步。游戏内显示歌词需要同作者的 HD2 Music Mod，请到其 B 站个人主页获取。插件使用系统解码器，手动选择并载入 ffmpeg.exe 是可选项。"
   }
 }

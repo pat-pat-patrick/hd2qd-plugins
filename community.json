@@ -34,6 +34,23 @@
           "sha256": "82efde74f2f4a2052764b3ab525cac0e2099c92b16df2e5a9a98bf0b897fee16"
         }
       ]
+    },
+    {
+      "file": "HD2QD.HD2Music.dll",
+      "title": "HD2 Music",
+      "summary": "Port of the HD2 Music mod by 127_MU (@127_MU on Bilibili); this project only ports and improves it. NetEase Cloud Music in the manager: QR/cookie/SMS sign-in, playlists, radio, podcasts and synced lyrics. In-game lyrics need the same author's HD2 Music Mod, available from their Bilibili page. The default build uses Windows system decoders; choosing and loading an external ffmpeg.exe is optional.",
+      "author": "ahe-meow",
+      "repository": "ahe-meow/hd2qd-hd2music",
+      "asset": "HD2QD.HD2Music.dll",
+      "api": 2,
+      "license": "MIT",
+      "versions": [
+        {
+          "version": "2.3.8",
+          "tag": "v2.3.8",
+          "sha256": "9d55f11f9f0c07eee3a657af70973c213d211984fadd8fe8445c1b7ed0b74dbc"
+        }
+      ]
     }
   ]
 }
