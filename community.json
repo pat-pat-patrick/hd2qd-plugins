@@ -32,6 +32,11 @@
           "version": "1.10.2",
           "tag": "v1.10.2",
           "sha256": "82efde74f2f4a2052764b3ab525cac0e2099c92b16df2e5a9a98bf0b897fee16"
+        },
+        {
+          "version": "1.10.3",
+          "tag": "v1.10.3",
+          "sha256": "6d590b562eb94a65bd42128edc7b81a49e69f3ca967034342010cfa65abcd294"
         }
       ]
     },
