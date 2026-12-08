@@ -41,8 +41,8 @@ import zipfile
 import zlib
 
 # The licences a community plugin may have (SPDX ids as GitHub reports them). Permissive ones, the
-# weak copylefts and the GPL; never AGPL or a licence not named here (the user, 2026-11-28: "OSI
-# 太宽泛"). The mirror keeps each listed version's source beside its file, so a GPL plugin's
+# weak copylefts and the GPL; never AGPL or a licence not named here. The mirror keeps each
+# listed version's source beside its file, so a GPL plugin's
 # source is offered wherever its file is.
 LICENCES = {
     "MIT", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "ISC", "0BSD", "Unlicense",
@@ -57,15 +57,15 @@ REQUIRED = ("file", "title", "summary", "author", "repository", "license", "api"
 
 # Each version is built by GitHub Actions, on a runner GitHub hosts, from the commit its tag names,
 # and carries a build provenance attestation (actions/attest-build-provenance): then the file the
-# list offers is the one the tag's source makes, not a file built elsewhere (the user, 2026-11-29). The versions
+# list offers is the one the tag's source makes, not a file built elsewhere. The versions
 # listed before the rule are named here; this set only gets shorter.
 BEFORE_PROVENANCE = {("hd2qd.bilimusic.dll", "1.3.11")}
 
 # No version carries a prebuilt program or library, or loads one at run time (Requirement 5): the
 # manager loads a plugin into its own process, so security software takes what it does for the
-# manager's doing (the user, 2026-11-30). The versions listed before the rule are named here, and
+# manager's doing. The versions listed before the rule are named here, and
 # the versions whose pull request was last updated before the rule was published (HD2 Music 2.3.8,
-# pull request 3: it embeds NuGet's QRCoder 1.4.3 unchanged; the user, 2026-12-01). This set only
+# pull request 3: it embeds NuGet's QRCoder 1.4.3 unchanged). This set only
 # gets shorter.
 BEFORE_NO_PROGRAMS = {
     ("hd2qd.bilimusic.dll", "1.3.11"),
@@ -117,7 +117,7 @@ def inspect(data):
 # Requirement 5: everything a plugin runs is compiled from its repository's source by its release
 # workflow. A program or library carried inside the DLL (or loaded at run time) is code no one
 # can read, and it runs in the manager's own process, so an antivirus that flags it flags Quick
-# Deploy (the user, 2026-11-30, on HD2 Music 2.3.5, which wrote out an embedded ffmpeg.exe).
+# Deploy (for example, HD2 Music 2.3.5 wrote out an embedded ffmpeg.exe).
 UNPACK_MAX = 256 * 1024 * 1024       # what one packed stream may unpack to, here
 DEPTH_MAX = 3                        # packed inside packed inside packed
 CLOSED = ((b"7z\xbc\xaf\x27\x1c", "a 7z archive"), (b"Rar!\x1a\x07", "a RAR archive"))

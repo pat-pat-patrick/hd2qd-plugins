@@ -326,6 +326,11 @@
           "version": "0.16.0",
           "tag": "v0.16.0",
           "sha256": "f01528bd06bdf3cbcb2281b91320f0d4b2187e5be994e5bbcfdb5885491405a9"
+        },
+        {
+          "version": "0.17.0",
+          "tag": "v0.17.0",
+          "sha256": "55dd570ae3c114ed45cd8617d3c65de5ab00afd620b1f959dab6c342756130b5"
         }
       ]
     }
