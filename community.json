@@ -49,6 +49,11 @@
           "version": "2.3.8",
           "tag": "v2.3.8",
           "sha256": "9d55f11f9f0c07eee3a657af70973c213d211984fadd8fe8445c1b7ed0b74dbc"
+        },
+        {
+          "version": "2.4.0",
+          "tag": "v2.4.0",
+          "sha256": "258f746c05f642c59c2b6cf4f076a516603d01275ce37683e658e00027cb13ee"
         }
       ]
     }
