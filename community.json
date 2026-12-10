@@ -21,7 +21,7 @@
     {
       "file": "HD2QD.LobbyBrowser.dll",
       "title": "Lobby Browser",
-      "summary": "Helldivers 2's public lobbies as a tab of the manager's window (Quick Deploy 0.25.0 and later) or a window of its own, so you pick the lobby you join instead of the game's random matchmaking: planet, front, difficulty, players, mission, region, SOS, ping, host and age; filters for planet, difficulty, mission, map, variant and region; presets.",
+      "summary": "Helldivers 2's public lobbies as a tab of the manager's window (Quick Deploy 0.27.0 and later) or a window of its own, so you pick the lobby you join instead of the game's random matchmaking: planet, front, difficulty, players, mission, region, SOS, ping, host and age; filters for planet, difficulty, mission, map, variant and region; presets.",
       "author": "ahe-meow",
       "repository": "ahe-meow/hd2qd-lobbybrowser",
       "asset": "HD2QD.LobbyBrowser.dll",
@@ -32,6 +32,11 @@
           "version": "1.10.2",
           "tag": "v1.10.2",
           "sha256": "82efde74f2f4a2052764b3ab525cac0e2099c92b16df2e5a9a98bf0b897fee16"
+        },
+        {
+          "version": "1.12.0",
+          "tag": "v1.12.0",
+          "sha256": "992f9b455142ab3cf572c36cb48169ba49ed46a7a471126b7bb2444c949e68f6"
         }
       ]
     },
