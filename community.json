@@ -54,6 +54,21 @@
           "version": "2.3.8",
           "tag": "v2.3.8",
           "sha256": "9d55f11f9f0c07eee3a657af70973c213d211984fadd8fe8445c1b7ed0b74dbc"
+        },
+        {
+          "version": "2.4.0",
+          "tag": "v2.4.0",
+          "sha256": "258f746c05f642c59c2b6cf4f076a516603d01275ce37683e658e00027cb13ee"
+        },
+        {
+          "version": "2.8.5",
+          "tag": "v2.8.5",
+          "sha256": "17561b2e570cec4eeede9a918b648bb752a9a436c25dae3c12d985ffdc331d74"
+        },
+        {
+          "version": "2.9.0",
+          "tag": "v2.9.0",
+          "sha256": "eb46b196b5e2ddf8f3f42d2871a28ddffe9c3aa71e657c211b80b6b21b87cd01"
         }
       ]
     }
